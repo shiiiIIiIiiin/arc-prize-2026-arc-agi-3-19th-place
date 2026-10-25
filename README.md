@@ -8,7 +8,7 @@
 
 大阪公立大学の学生チーム「大阪公立大学生AIチーム」として、ARC Prize 2026 の **ARC-AGI-3** に参加しています。
 
-ARC-AGI-2 には個人で参加しています → [arc-prize-2026-arc-agi-2](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-2)
+ARC-AGI-2 には個人で参加しています → [arc-prize-2026-arc-agi-2-solo](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-2-solo)
 
 ### 実績
 
@@ -46,7 +46,7 @@ Claude Code と一緒に取り組んでいます。
 
 We compete in **ARC-AGI-3** of ARC Prize 2026 as a student team from Osaka Metropolitan University ("大阪公立大学生AIチーム").
 
-I compete in ARC-AGI-2 solo → [arc-prize-2026-arc-agi-2](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-2)
+I compete in ARC-AGI-2 solo → [arc-prize-2026-arc-agi-2-solo](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-2-solo)
 
 ### Results
 
