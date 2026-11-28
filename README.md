@@ -8,6 +8,8 @@ ARC-AGI-2 → [arc-prize-2026-arc-agi-2-9th-place](https://github.com/shiiiIIiIi
 
 公開リーダーボード **19位 / 4,923チーム**（43.73、チーム「大阪公立大学 & Maciej & Natalia」、金メダル圏内）
 
+チームの解法は Kaggle の writeup にまとめています → [19th Public LB Place Writeup](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/19th-public-lb-place-writeup)
+
 > プライベートリーダーボードの結果は 2026年12月4日に発表される予定です。
 
 ## 経緯
