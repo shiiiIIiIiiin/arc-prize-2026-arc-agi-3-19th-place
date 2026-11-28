@@ -2,7 +2,7 @@
 
 大阪公立大学の学生チームとして、ARC Prize 2026 の **ARC-AGI-3** に参加しました（Kaggle: [shiiin9](https://www.kaggle.com/shiiin9)）。コンペは 2026年11月2日に終了しています。
 
-ARC-AGI-2 → [arc-prize-2026-arc-agi-2-solo](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-2-solo)
+ARC-AGI-2 → [arc-prize-2026-arc-agi-2-9th-place](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-2-9th-place)
 
 ## 実績
 
