@@ -1,79 +1,41 @@
-# ARC Prize 2026 — ARC-AGI-3｜大阪公立大学生AIチーム
+# ARC Prize 2026 — ARC-AGI-3
 
-[日本語](#日本語) | [English](#english)
+大阪公立大学の学生チームとして、ARC Prize 2026 の **ARC-AGI-3** に参加しました（Kaggle: [shiiin9](https://www.kaggle.com/shiiin9)）。コンペは 2026年11月2日に終了しています。
 
----
+ARC-AGI-2 → [arc-prize-2026-arc-agi-2-solo](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-2-solo)
 
-## 日本語
+## 実績
 
-大阪公立大学の学生チーム「大阪公立大学生AIチーム」として、ARC Prize 2026 の **ARC-AGI-3** に参加しています。
+公開リーダーボード **19位 / 4,923チーム**（43.73、チーム「大阪公立大学 & Maciej & Natalia」、金メダル圏内）
 
-ARC-AGI-2 には個人で参加しています → [arc-prize-2026-arc-agi-2-solo](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-2-solo)
+> プライベートリーダーボードの結果は 2026年12月4日に発表される予定です。
 
-### 実績
+## 経緯
 
-| 実績 | 時点 |
-|---|---|
-| 公開リーダーボード **全体最高7位**（5.68、当時のチーム名 AFF AI CLUB） | 2026-09-09 |
-| 公開リーダーボード **14位**（38.98） | 2026-10-22 |
-| 公開ノートブックの中でパブリックスコア **1位**（[Duck plus ours](https://www.kaggle.com/code/shiiin9/duck-plus-ours)） | 公開当時 |
-| 公開ノートブックの中でパブリックスコア **2位**（[31.54 in a Single Sub](https://www.kaggle.com/code/shiiin9/affectify-arc-31-54-in-a-single-sub)） | 公開当時 |
+2026年9月9日に公開リーダーボードで7位（5.68、当時のチーム名 AFF AI CLUB）まで上がりました。合併の直前の10月22日には14位（38.98）でした。締切の約1週間前に他のチームと合併し、最終的に19位で終えました。
 
-### リーダーボード
+## 取り組んだこと
 
-**最高7位（2026-09-09）**
+限られた9時間の中で、LLM のエージェントに「どのゲームを考えさせるか」を決める時間配分に力を入れました。
 
-![ARC-AGI-3 の公開リーダーボード。2026-09-09 に AFF AI CLUB が7位、5.68点](images/arc-agi-3_lb_2026-09-09_rank7.png)
+- 公開されていた上位解法に、自作の優先度の式を組み込んだ
+- 9時間の本番の走行を約0.5ミリ秒で再現するシミュレータを作り（Python → C++）、GPU を使わずに配分の式を探した
 
-**14位（2026-10-22）**
-
-![ARC-AGI-3 の公開リーダーボード。2026-10-22 に大阪公立大学生AIチームが14位、38.98点](images/arc-agi-3_lb_2026-10-22_rank14.png)
-
-### 公開ノートブック
+競技中に、ノートブックを Kaggle で2本公開しました。公開当時、公開ノートブックの中でパブリックスコアが1位と2位でした。
 
 - [Duck plus ours](https://www.kaggle.com/code/shiiin9/duck-plus-ours)
 - [大阪公立大学 Affectify ARC支部🐙｜31.54 in a Single Sub](https://www.kaggle.com/code/shiiin9/affectify-arc-31-54-in-a-single-sub)
 
-### 解法について
+## リーダーボード
 
-競技期間中のため、解法は上の公開ノートブックに書いた範囲を超えては公開しません。
+**最終：19位**
 
-Claude Code と一緒に取り組んでいます。
+![ARC-AGI-3 の最終の公開リーダーボード。大阪公立大学 & Maciej & Natalia が19位、43.73点](images/arc-agi-3_lb_final_rank19.png)
 
----
+**合併前の最高7位（2026-09-09）**
 
-## English
+![ARC-AGI-3 の公開リーダーボード。2026-09-09 に AFF AI CLUB が7位、5.68点](images/arc-agi-3_lb_2026-09-09_rank7.png)
 
-We compete in **ARC-AGI-3** of ARC Prize 2026 as a student team from Osaka Metropolitan University ("大阪公立大学生AIチーム").
+**合併の直前に14位（2026-10-22）**
 
-I compete in ARC-AGI-2 solo → [arc-prize-2026-arc-agi-2-solo](https://github.com/shiiiIIiIiiin/arc-prize-2026-arc-agi-2-solo)
-
-### Results
-
-| Result | Date |
-|---|---|
-| **Best rank: 7th overall** on the public leaderboard (5.68, as team "AFF AI CLUB") | 2026-09-09 |
-| **14th** on the public leaderboard (38.98) | 2026-10-22 |
-| **#1 public notebook** by public score ([Duck plus ours](https://www.kaggle.com/code/shiiin9/duck-plus-ours)) | at the time of publication |
-| **#2 public notebook** by public score ([31.54 in a Single Sub](https://www.kaggle.com/code/shiiin9/affectify-arc-31-54-in-a-single-sub)) | at the time of publication |
-
-### Leaderboard
-
-**Best rank: 7th (2026-09-09)**
-
-![ARC-AGI-3 public leaderboard on 2026-09-09: AFF AI CLUB 7th with 5.68](images/arc-agi-3_lb_2026-09-09_rank7.png)
-
-**14th (2026-10-22)**
-
-![ARC-AGI-3 public leaderboard on 2026-10-22: 14th with 38.98](images/arc-agi-3_lb_2026-10-22_rank14.png)
-
-### Public notebooks
-
-- [Duck plus ours](https://www.kaggle.com/code/shiiin9/duck-plus-ours)
-- [31.54 in a Single Sub](https://www.kaggle.com/code/shiiin9/affectify-arc-31-54-in-a-single-sub)
-
-### About our solution
-
-The competition is still running, so we do not share anything about our solution beyond what is in the public notebooks above.
-
-Built together with Claude Code.
+![ARC-AGI-3 の公開リーダーボード。2026-10-22 に大阪公立大学生AIチームが14位、38.98点](images/arc-agi-3_lb_2026-10-22_rank14.png)
